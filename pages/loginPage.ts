@@ -7,7 +7,7 @@ export class LoginPage {
   private loginButton: Locator;
   constructor(page: Page) {
     this.page = page;
-    this.usernameInput  = this.page.getByPlaceholder('Username');
+    this.usernameInput  = this.page.getByLabel('Username');
     this.passwordInput = this.page.getByPlaceholder('Password');
     this.loginButton = this.page.getByRole('button', { name: 'login' }); 
   }
