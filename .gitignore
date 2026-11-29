@@ -3,6 +3,9 @@
 node_modules/
 /test-results/
 /playwright-report/
+Test-results/
+.env
+.DS_store
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
